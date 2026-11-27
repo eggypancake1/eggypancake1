@@ -32,10 +32,6 @@
 
 
 <div align="center">
-<img width="500" alt="bear__fliter--dark-crimson-sepia__channel--red__mode--normal" src="https://github.com/user-attachments/assets/4c95aee9-0259-470c-aba2-261881438cd2" />
-
-
-<div align="center">
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/886c80d3-a7bb-4381-9f59-ba341661bb14" />
 
 <details>
