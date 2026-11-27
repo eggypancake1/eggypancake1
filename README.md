@@ -4,7 +4,7 @@
 
 
   
-[interests](https://listography.com/eggypancake) <a href="https://listography.com/eggypancake" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> [rentry](https://rentry.co/eggypancake) <a href="https://rentry.co/eggypancake/" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> [ata](https://eggypancake.atabook.org/) <a href="https://eggypancake.atabook.org/" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> 
+[interests](https://listography.com/eggypancake) <a href="https://listography.com/eggypancake" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> [ata](https://eggypancake.atabook.org/) <a href="https://eggypancake.atabook.org/" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> 
 
 <img width="500" alt="bird" src="https://github.com/user-attachments/assets/c060b04c-b81b-4db9-aeae-dbdcd37e1935" />
 
