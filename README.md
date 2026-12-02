@@ -38,5 +38,3 @@
     <summary>i hate gh</summary>
     GITHUB ACTUALLY PISSES ME OFF. cuz wdym im doing everything in my power to add a gif and ive done it before and it still doesnt show up. GOD forbid im not tech savvy HELP PLEASE. somehow i cant even add a graphic inbetween links without the graphic itself either dissapearing or becoming apart of the link. omfg end me rn
 </details>
-
-
