@@ -4,11 +4,9 @@
   
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31qnhtvzl4enhpjlqqw3fisp4fku&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53879d&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
-<div align="center">
-  
-<img width="500" alt="pear" src="https://github.com/user-attachments/assets/faf96148-7662-46e0-9767-f55f0cb24ed0" />
 
 [interests](https://listography.com/eggypancake) <a href="https://listography.com/eggypancake" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> [ata](https://eggypancake.atabook.org/) <a href="https://eggypancake.atabook.org/" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> 
+
 
 <div align="center">
   
