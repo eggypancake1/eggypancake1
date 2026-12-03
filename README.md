@@ -1,17 +1,21 @@
+
+
 <div align="center">
   
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31qnhtvzl4enhpjlqqw3fisp4fku&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53879d&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
 <div align="center">
   
-<img width="400" alt="pik" src="https://github.com/user-attachments/assets/d0de66d6-e9d3-4656-9b4e-1f24a470fba8" />
+<img width="500" alt="pear" src="https://github.com/user-attachments/assets/faf96148-7662-46e0-9767-f55f0cb24ed0" />
 
 [interests](https://listography.com/eggypancake) <a href="https://listography.com/eggypancake" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> [ata](https://eggypancake.atabook.org/) <a href="https://eggypancake.atabook.org/" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> 
 
 <div align="center">
   
-<img width="400" alt="li" src="https://github.com/user-attachments/assets/87cdfcdf-2c78-4f03-ab37-85610e3815f5" />
-
+<img width="500" alt="li" src="https://github.com/user-attachments/assets/87cdfcdf-2c78-4f03-ab37-85610e3815f5" />
+<div align="center">
+  
+<img width="500" alt="atethem" src="https://github.com/user-attachments/assets/ee1744e9-7542-4fe1-a8fa-c61b506b2a60" />
 
 <div align="center">
 
