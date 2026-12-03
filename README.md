@@ -4,7 +4,7 @@
 
 
 [fluffle](https://fluffle.cc/eggypancake) <a href="https://fluffle.cc/eggypancake" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> <img width="30" alt="fro" src="https://github.com/user-attachments/assets/f7082ed5-c451-40df-a031-62140fcfca1a" />
-[interests](https://listography.com/eggypancake) <a href="https://listography.com/eggypancake" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"><img width="30" alt="crab" src="https://github.com/user-attachments/assets/aa053a27-3a22-4c48-87cd-f176f287aae5" />
+[listo](https://listography.com/eggypancake) <a href="https://listography.com/eggypancake" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"><img width="30" alt="crab" src="https://github.com/user-attachments/assets/aa053a27-3a22-4c48-87cd-f176f287aae5" />
 [ata](https://eggypancake.atabook.org/) <a href="https://eggypancake.atabook.org/" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> 
 
 
