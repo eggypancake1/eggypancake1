@@ -5,12 +5,13 @@
 <div align="center">
   
 <img width="400" alt="pik" src="https://github.com/user-attachments/assets/d0de66d6-e9d3-4656-9b4e-1f24a470fba8" />
+
+[interests](https://listography.com/eggypancake) <a href="https://listography.com/eggypancake" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> [ata](https://eggypancake.atabook.org/) <a href="https://eggypancake.atabook.org/" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> 
+
 <div align="center">
   
 <img width="400" alt="li" src="https://github.com/user-attachments/assets/87cdfcdf-2c78-4f03-ab37-85610e3815f5" />
 
-
-[interests](https://listography.com/eggypancake) <a href="https://listography.com/eggypancake" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> [ata](https://eggypancake.atabook.org/) <a href="https://eggypancake.atabook.org/" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> 
 
 <div align="center">
 
