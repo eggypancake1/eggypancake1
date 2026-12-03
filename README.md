@@ -1,11 +1,9 @@
-
-
 <div align="center">
   
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31qnhtvzl4enhpjlqqw3fisp4fku&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53879d&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
 
-[interests](https://listography.com/eggypancake) <a href="https://listography.com/eggypancake" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> [ata](https://eggypancake.atabook.org/) <a href="https://eggypancake.atabook.org/" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> 
+[rentry](https://rentry.co/eggypancake) <a href="https://rentry.co/eggypancake" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;">   [interests](https://listography.com/eggypancake) <a href="https://listography.com/eggypancake" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> [ata](https://eggypancake.atabook.org/) <a href="https://eggypancake.atabook.org/" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> 
 
 
 <div align="center">
