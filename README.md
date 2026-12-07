@@ -7,10 +7,6 @@
 [listo](https://listography.com/eggypancake) <a href="https://listography.com/eggypancake" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"><img width="30" alt="crab" src="https://github.com/user-attachments/assets/aa053a27-3a22-4c48-87cd-f176f287aae5" />
 [ata](https://eggypancake.atabook.org/) <a href="https://eggypancake.atabook.org/" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> 
 
-
-<div align="center">
-  
-<img width="500" alt="pik" src="https://github.com/user-attachments/assets/2b922601-dff7-40cd-a609-b47929e48dc2" />
 <div align="center">
   
 <img width="500" alt="atethem" src="https://github.com/user-attachments/assets/ee1744e9-7542-4fe1-a8fa-c61b506b2a60" />
