@@ -1,3 +1,4 @@
+
 <div align="center">
   
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31qnhtvzl4enhpjlqqw3fisp4fku&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53879d&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
@@ -25,13 +26,16 @@
 
 
 <div align="center">
-<img width="500" alt="gggng" src="https://github.com/user-attachments/assets/e319d691-a647-42e8-ab8d-35f8fa6148e3" />
+<img width="500" alt="Screenshot 2026-11-22 121503" src="https://github.com/user-attachments/assets/d2624329-e334-4919-b0c0-8307b82fd6cd" />
 
 
 <div align="center">
 <img width="250" alt="Screenshot 2026-11-07 001427" src="https://github.com/user-attachments/assets/660f94e6-6ed5-4349-8a49-1aa42cdad3ec" />
 <img width="250" alt="Screenshot 2026-10-28 221128" src="https://github.com/user-attachments/assets/c92a70ea-ec25-4f9f-b282-2fdd09445f27" />
 
+
+<div align="center">
+<img width="500" alt="gggng" src="https://github.com/user-attachments/assets/e319d691-a647-42e8-ab8d-35f8fa6148e3" />
 
 <div align="center">
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/886c80d3-a7bb-4381-9f59-ba341661bb14" />
