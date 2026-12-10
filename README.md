@@ -15,9 +15,8 @@
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/403b5694-2e0f-4c8b-b34c-b91ac5e2a6e9" />
 
-
 <div align="center">
-<img width="500" alt="Screenshot 2026-11-06 220406" src="https://github.com/user-attachments/assets/cdc856f1-fd89-45e2-a8c0-766888da12a3" />
+<img width="500" alt="Screenshot 2026-11-09 222442" src="https://github.com/user-attachments/assets/f0876e5d-0e21-4f0c-b35c-d7a41df26ed1" />
 
 
 <div align="center">
