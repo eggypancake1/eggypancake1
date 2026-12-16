@@ -10,10 +10,6 @@
 <div align="center">
 
 <img width="250" alt="grub" src="https://github.com/user-attachments/assets/f2a60d7a-a03b-4428-aed8-eb17ad806c3c" />
-  
-<div align="center">
-
-<img width="250" alt="atethem" src="https://github.com/user-attachments/assets/ee1744e9-7542-4fe1-a8fa-c61b506b2a60" />
 
 ***
 <div align="center">
@@ -51,3 +47,7 @@
 <div align="center">
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/886c80d3-a7bb-4381-9f59-ba341661bb14" />
 </details>
+
+<div align="center">
+
+<img width="250" alt="atethem" src="https://github.com/user-attachments/assets/ee1744e9-7542-4fe1-a8fa-c61b506b2a60" />
