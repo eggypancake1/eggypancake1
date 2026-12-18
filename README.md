@@ -3,15 +3,15 @@
   
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31qnhtvzl4enhpjlqqw3fisp4fku&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53879d&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
-[fluffle](https://fluffle.cc/eggypancake) <a href="https://fluffle.cc/eggypancake" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> <img width="10" alt="4f061eb5" src="https://github.com/user-attachments/assets/18963fc6-cd90-4cb6-ae7f-afc05e64b33d" />
-[listo](https://listography.com/eggypancake) <a href="https://listography.com/eggypancake" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;">
+[straw](https://manamalice.straw.page/) <img width="10" alt="4f061eb5" src="https://github.com/user-attachments/assets/18963fc6-cd90-4cb6-ae7f-afc05e64b33d" />
+[listo](https://listography.com/eggypancake)
 
 
 <div align="center">
 
 <img width="250" alt="grub" src="https://github.com/user-attachments/assets/f2a60d7a-a03b-4428-aed8-eb17ad806c3c" />
 
-[ata](https://eggypancake.atabook.org/) <a href="https://eggypancake.atabook.org/" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> <img width="10" alt="4f061eb5" src="https://github.com/user-attachments/assets/18963fc6-cd90-4cb6-ae7f-afc05e64b33d" /> [straw](https://manamalice.straw.page/)
+[ata](https://eggypancake.atabook.org/) <img width="10" alt="4f061eb5" src="https://github.com/user-attachments/assets/18963fc6-cd90-4cb6-ae7f-afc05e64b33d" /> [fluffle](https://fluffle.cc/eggypancake)
 
 ***
 <div align="center">
