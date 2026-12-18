@@ -5,11 +5,13 @@
 
 [fluffle](https://fluffle.cc/eggypancake) <a href="https://fluffle.cc/eggypancake" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> <img width="10" alt="4f061eb5" src="https://github.com/user-attachments/assets/18963fc6-cd90-4cb6-ae7f-afc05e64b33d" />
 [listo](https://listography.com/eggypancake) <a href="https://listography.com/eggypancake" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"><img width="10" alt="4f061eb5" src="https://github.com/user-attachments/assets/18963fc6-cd90-4cb6-ae7f-afc05e64b33d" />
-[ata](https://eggypancake.atabook.org/) <a href="https://eggypancake.atabook.org/" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;">
+
 
 <div align="center">
 
 <img width="250" alt="grub" src="https://github.com/user-attachments/assets/f2a60d7a-a03b-4428-aed8-eb17ad806c3c" />
+
+[ata](https://eggypancake.atabook.org/) <a href="https://eggypancake.atabook.org/" style="color: D7B893; text-decoration: underline;text-decoration-style: dotted;"> <img width="10" alt="4f061eb5" src="https://github.com/user-attachments/assets/18963fc6-cd90-4cb6-ae7f-afc05e64b33d" /> [straw](https://manamalice.straw.page/)
 
 ***
 <div align="center">
