@@ -7,11 +7,11 @@
 
 
 <div align="center">
-<img width="250" alt="div2 (1)" src="https://github.com/user-attachments/assets/1f79915c-4cf6-41db-b3c4-f4fce8c2bc0b" />
+<img width="345" alt="div2 (1)" src="https://github.com/user-attachments/assets/1f79915c-4cf6-41db-b3c4-f4fce8c2bc0b" />
 <div align="center">
-<img width="250" alt="knig" src="https://github.com/user-attachments/assets/8f8af642-698f-4a08-8eb7-19db44f89656" />
+<img width="315" alt="knig" src="https://github.com/user-attachments/assets/8f8af642-698f-4a08-8eb7-19db44f89656" />
 <div align="center">
-<img width="250" alt="div1 (1)" src="https://github.com/user-attachments/assets/64abfc74-35b7-418a-a819-e0cbd79a7eaf" />
+<img width="345" alt="div1 (1)" src="https://github.com/user-attachments/assets/64abfc74-35b7-418a-a819-e0cbd79a7eaf" />
 
 [ata](https://eggypancake.atabook.org/) <img width="10" alt="4f061eb5" src="https://github.com/user-attachments/assets/18963fc6-cd90-4cb6-ae7f-afc05e64b33d" /> [fluffle](https://fluffle.cc/eggypancake)
 
