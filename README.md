@@ -1,5 +1,3 @@
-
-
 <div align="center">
   
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31qnhtvzl4enhpjlqqw3fisp4fku&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53879d&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
@@ -10,7 +8,7 @@
 
 <div align="center">
 
-<img width="250" alt="grub" src="https://github.com/user-attachments/assets/f2a60d7a-a03b-4428-aed8-eb17ad806c3c" />
+<img width="250" alt="knig" src="https://github.com/user-attachments/assets/8f8af642-698f-4a08-8eb7-19db44f89656" />
 
 [ata](https://eggypancake.atabook.org/) <img width="10" alt="4f061eb5" src="https://github.com/user-attachments/assets/18963fc6-cd90-4cb6-ae7f-afc05e64b33d" /> [fluffle](https://fluffle.cc/eggypancake)
 
