@@ -1,8 +1,6 @@
 <div align="center">
 <img width="500" alt="div11__fliter--spring-grass__channel--red__mode--normal" src="https://github.com/user-attachments/assets/a26e75ac-a15f-4055-8b18-6467ccbe976f" />
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31qnhtvzl4enhpjlqqw3fisp4fku&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53879d&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
-
 ᵒʰ ᵍᵒˡᵈᵉⁿ ᵇᵒʸ, ᵈᵒⁿ'ᵗ ᵃᶜᵗ ˡᶦᵏᵉ ʸᵒᵘ ʷᵉʳᵉ ᵏᶦⁿᵈ
 
 [straw](https://manamalice.straw.page/) <img width="10" alt="4f061eb5" src="https://github.com/user-attachments/assets/18963fc6-cd90-4cb6-ae7f-afc05e64b33d" />
@@ -48,6 +46,8 @@
 <img width="250" alt="atethem" src="https://github.com/user-attachments/assets/ee1744e9-7542-4fe1-a8fa-c61b506b2a60" />
   
 </details>
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31qnhtvzl4enhpjlqqw3fisp4fku&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53879d&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
 <div align="center">
 
