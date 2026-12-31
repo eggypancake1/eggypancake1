@@ -1,3 +1,4 @@
+
 <div align="center">
   
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31qnhtvzl4enhpjlqqw3fisp4fku&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53879d&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
@@ -11,11 +12,11 @@
 
 
 <div align="center">
-<img width="345" alt="div2 (1)" src="https://github.com/user-attachments/assets/1f79915c-4cf6-41db-b3c4-f4fce8c2bc0b" />
+<img width="345" alt="823489f6bf54d09c4d61b6cc5e23201f__fliter--spring-grass__channel--red__mode--normal" src="https://github.com/user-attachments/assets/d6dd1c05-35e9-4967-a9a2-6f2aaf5c1b2c" />
 <div align="center">
-<img width="315" alt="knig" src="https://github.com/user-attachments/assets/8f8af642-698f-4a08-8eb7-19db44f89656" />
+<img width="315" alt="bggggin__fliter--spring-grass__channel--red__mode--normal" src="https://github.com/user-attachments/assets/a3dcf90a-f161-4921-bc0e-e944e2341db5" />
 <div align="center">
-<img width="345" alt="div1 (1)" src="https://github.com/user-attachments/assets/64abfc74-35b7-418a-a819-e0cbd79a7eaf" />
+<img width="345" alt="823489f6bf54d09c4d61b6cc5e23201f__fliter--spring-grass__channel--red__mode--normal" src="https://github.com/user-attachments/assets/d6dd1c05-35e9-4967-a9a2-6f2aaf5c1b2c" />
 
 [ata](https://eggypancake.atabook.org/) <img width="10" alt="4f061eb5" src="https://github.com/user-attachments/assets/18963fc6-cd90-4cb6-ae7f-afc05e64b33d" /> [fluffle](https://fluffle.cc/eggypancake)
 
