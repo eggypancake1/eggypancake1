@@ -21,7 +21,6 @@
 
 [ata](https://eggypancake.atabook.org/) <img width="10" alt="4f061eb5" src="https://github.com/user-attachments/assets/18963fc6-cd90-4cb6-ae7f-afc05e64b33d" /> [fluffle](https://fluffle.cc/eggypancake)
 
-***
 <div align="center">
 
 <img width="100" height="59" alt="oshen" src="https://github.com/user-attachments/assets/43de06b3-b7a8-4c16-9b51-309dfd74e700" /> <img width="99" height="56" alt="pluto" src="https://github.com/user-attachments/assets/6ccd50c4-f30c-48c8-90f1-ea8a7ba2e03f" />
@@ -34,7 +33,7 @@
 <img width="99" height="56" alt="tumblr_9bb6ad2b41b2ca8bd4083caaa9afda74_03b66765_100" src="https://github.com/user-attachments/assets/21cf8f70-dbba-4eb2-aebb-9845b7e8a408" />
 
 
-
+***
 
 <details>
     <summary>𑣲</summary>
@@ -63,9 +62,8 @@
   
 <div align="center">
 <img width="500" alt="tumblr-5d512005d414f718a6d3690150f9be0e-da1e84e2-2048__fliter--spring-grass__channel--red__mode--normal" src="https://github.com/user-attachments/assets/12670454-55e5-4628-9738-31186bc91929" />
-  
-</details>
 
 <div align="center">
-
 <img width="250" alt="atethem" src="https://github.com/user-attachments/assets/ee1744e9-7542-4fe1-a8fa-c61b506b2a60" />
+  
+</details>
