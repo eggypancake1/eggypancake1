@@ -3,8 +3,8 @@
 
 ᵒʰ ᵍᵒˡᵈᵉⁿ ᵇᵒʸ, ᵈᵒⁿ'ᵗ ᵃᶜᵗ ˡᶦᵏᵉ ʸᵒᵘ ʷᵉʳᵉ ᵏᶦⁿᵈ
 
-[straw](https://manamalice.straw.page/) <img width="10" alt="4f061eb5" src="https://github.com/user-attachments/assets/18963fc6-cd90-4cb6-ae7f-afc05e64b33d" />
-[listo](https://listography.com/eggypancake)
+[**straw**](https://manamalice.straw.page/) <img width="10" alt="4f061eb5" src="https://github.com/user-attachments/assets/18963fc6-cd90-4cb6-ae7f-afc05e64b33d" />
+[*listo*](https://listography.com/eggypancake)
 
 
 <div align="center">
@@ -14,7 +14,7 @@
 <div align="center">
 <img width="345" alt="823489f6bf54d09c4d61b6cc5e23201f__fliter--spring-grass__channel--red__mode--normal" src="https://github.com/user-attachments/assets/d6dd1c05-35e9-4967-a9a2-6f2aaf5c1b2c" />
 
-[ata](https://eggypancake.atabook.org/) <img width="10" alt="4f061eb5" src="https://github.com/user-attachments/assets/18963fc6-cd90-4cb6-ae7f-afc05e64b33d" /> [fluffle](https://fluffle.cc/eggypancake)
+[*ata*](https://eggypancake.atabook.org/) <img width="10" alt="4f061eb5" src="https://github.com/user-attachments/assets/18963fc6-cd90-4cb6-ae7f-afc05e64b33d" /> [**fluffle**](https://fluffle.cc/eggypancake)
 
 <div align="center">
 
