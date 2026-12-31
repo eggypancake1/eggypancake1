@@ -23,9 +23,6 @@
 
 <div align="center">
 
-
-***
-
 <details>
     <summary>𑣲</summary>
 <img width="500" alt="tumblr-5381946ed1fe5b94297b75e0effb59d7-c9412988-2048 (1)__fliter--spring-grass__channel--red__mode--normal" src="https://github.com/user-attachments/assets/f1d1d84c-8258-460c-a6f1-a1fead061a1b" />
