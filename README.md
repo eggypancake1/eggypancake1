@@ -23,9 +23,17 @@
 ***
 <div align="center">
 
-<img width="99" height="56" alt="icecube" src="https://github.com/user-attachments/assets/021b70a0-151b-4b21-ac12-a5c223c8e946" /> <img width="99" height="56" alt="pluto" src="https://github.com/user-attachments/assets/6ccd50c4-f30c-48c8-90f1-ea8a7ba2e03f" /><img width="99" height="56" alt="firefly" src="https://github.com/user-attachments/assets/ac14a141-8161-4d05-94a6-183195519fe1" />
+<img width="100" height="59" alt="oshen" src="https://github.com/user-attachments/assets/43de06b3-b7a8-4c16-9b51-309dfd74e700" /> <img width="99" height="56" alt="pluto" src="https://github.com/user-attachments/assets/6ccd50c4-f30c-48c8-90f1-ea8a7ba2e03f" />
+<img width="99" height="56" alt="ocean2" src="https://github.com/user-attachments/assets/208e467f-9512-4e9d-9fb4-c8b1fd2223c8" />
+
+
+
 <div align="center">
-<img width="100" height="59" alt="kelp" src="https://github.com/user-attachments/assets/989dd16c-7b8e-4da9-bc41-2cec397c5d30" /><img width="99" height="56" alt="possum" src="https://github.com/user-attachments/assets/96de1666-cbbe-4f58-9321-80135acd5550" /><img width="99" height="56" alt="licked" src="https://github.com/user-attachments/assets/f4a5fd61-526f-4773-9b64-768ad6bbd59f" />
+<img width="99" height="55" alt="exit" src="https://github.com/user-attachments/assets/4fbd1986-2b52-42c8-aac6-4d32e76f6504" /><img width="99" height="56" alt="possum" src="https://github.com/user-attachments/assets/96de1666-cbbe-4f58-9321-80135acd5550" />
+<img width="99" height="56" alt="tumblr_9bb6ad2b41b2ca8bd4083caaa9afda74_03b66765_100" src="https://github.com/user-attachments/assets/21cf8f70-dbba-4eb2-aebb-9845b7e8a408" />
+
+
+
 
 <details>
     <summary>𑣲</summary>
